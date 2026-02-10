@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ardi | Pentingnya Literasi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #e5e5e5;
+        }
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+        }
+        .gold-gradient {
+            background: linear-gradient(90deg, #d4af37, #f9e29d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-blur {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .card-blur:hover {
+            border-color: #d4af37;
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <div class="text-2xl font-bold gold-gradient tracking-tighter">ARDI.</div>
+        <ul class="hidden md:flex space-x-8 text-sm uppercase tracking-widest opacity-80">
+            <li class="hover:text-yellow-500 cursor-pointer transition">Beranda</li>
+            <li class="hover:text-yellow-500 cursor-pointer transition">Visi</li>
+            <li class="hover:text-yellow-500 cursor-pointer transition">Kontak</li>
+        </ul>
+    </nav>
+
+    <header class="py-24 px-6 text-center max-w-4xl mx-auto">
+        <h1 class="text-5xl md:text-7xl mb-6 leading-tight">Membaca Adalah <span class="gold-gradient">Kekuatan</span> Tanpa Batas</h1>
+        <p class="text-lg md:text-xl opacity-60 font-light leading-relaxed">
+            Literasi bukan sekadar mengeja kata, melainkan kemampuan untuk memahami, menganalisis, dan menaklukkan dunia melalui pengetahuan.
+        </p>
+        <div class="mt-10">
+            <button class="bg-[#d4af37] text-black px-8 py-3 rounded-full font-semibold hover:bg-yellow-400 transition shadow-lg shadow-yellow-900/20">
+                Mulai Menjelajah
+            </button>
+        </div>
+    </header>
+
+    <section class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="card-blur p-8 rounded-2xl text-center">
+                <div class="text-3xl mb-4 text-[#d4af37]">01</div>
+                <h3 class="text-xl font-semibold mb-3">Kritis Berpikir</h3>
+                <p class="opacity-60 text-sm leading-relaxed">Membantu kita menyaring informasi di tengah gempuran hoaks dan disinformasi digital.</p>
+            </div>
+            <div class="card-blur p-8 rounded-2xl text-center">
+                <div class="text-3xl mb-4 text-[#d4af37]">02</div>
+                <h3 class="text-xl font-semibold mb-3">Wawasan Luas</h3>
+                <p class="opacity-60 text-sm leading-relaxed">Melihat dunia dari berbagai perspektif tanpa harus melangkah keluar dari pintu rumah.</p>
+            </div>
+            <div class="card-blur p-8 rounded-2xl text-center">
+                <div class="text-3xl mb-4 text-[#d4af37]">03</div>
+                <h3 class="text-xl font-semibold mb-3">Peluang Karir</h3>
+                <p class="opacity-60 text-sm leading-relaxed">Keterampilan literasi yang baik adalah fondasi utama bagi kesuksesan profesional di era modern.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-[#0e0e0e] text-center italic border-y border-white/5">
+        <div class="max-w-3xl mx-auto px-6">
+            <p class="text-2xl opacity-90 leading-relaxed">"Makin banyak yang kamu baca, makin banyak hal yang kamu ketahui. Makin banyak yang kamu pelajari, makin banyak tempat yang akan kamu kunjungi."</p>
+            <p class="mt-4 font-bold text-[#d4af37] uppercase tracking-widest text-sm">— Dr. Seuss</p>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center opacity-40 text-xs tracking-widest mt-20">
+        &copy; 2026 ARDI PROJECT. SEMUA HAK CIPTA DILINDUNGI.
+    </footer>
+
+</body>
+  </html>
